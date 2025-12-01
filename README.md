@@ -1,5 +1,7 @@
 # PEDeps
 
+[简体中文](README.zh.md) [English](README.md)
+
 A command-line tool written in Rust that analyzes PE (Portable Executable) files and lists their dependencies. It can
 analyze both EXE and DLL files on Windows systems.
 

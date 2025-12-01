@@ -1,5 +1,7 @@
 # PEDeps
 
+[简体中文](README.zh.md) [English](README.md)
+
 一个用Rust编写的命令行工具，用于分析PE（Portable Executable）文件并列出其依赖项。它可以分析Windows系统上的EXE和DLL文件。
 
 ## 功能特性

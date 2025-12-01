@@ -51,9 +51,13 @@ fn main() -> Result<()> {
         imports = imports
             .iter()
             .map(|s| {
-                find_system_dependencies_path(&bitness, s)
-                    .to_string_lossy()
-                    .to_string()
+                if let Some(path) = find_soft_dependencies_path(&args.input, s) {
+                    path.to_string_lossy().to_string()
+                } else {
+                    find_system_dependencies_path(&bitness, s)
+                        .to_string_lossy()
+                        .to_string()
+                }
             })
             .collect::<Vec<_>>()
     }
